@@ -1,0 +1,7 @@
+name: JacksPaperShieldSoundFix
+version: 1.0.0
+main: me.jackthedevv.jacksShieldSoundFix.JacksShieldSoundFix
+api-version: 1.21
+author: Jackthedevv
+website: https://jackthedevv.xyz/
+description: Fixes the dumb bug where shields in papermc dont make sounds after 1.21.3
